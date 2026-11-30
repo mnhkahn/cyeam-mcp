@@ -1,5 +1,7 @@
 FROM node:20-alpine
 
+RUN apk add --no-cache font-noto-cjk
+
 WORKDIR /app
 
 # 安装依赖
