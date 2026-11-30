@@ -36,6 +36,7 @@
 
 ## techniques
 - [[A2A 协议：开启 AI 智能体互联互通新时代]] — Agent2Agent (A2A) 协议是由 Google 联合 50+ 合作伙伴共同推出的开放标准协议，旨在为 AI 智能体之间提供安全、标准化的通信与协作框架，实现不同框架、不同平台构建的智能体之间的互联互通。
+- [[ACP 协议详解（Agent Client Protocol）]] — 介绍 Agent Client Protocol 的通信模型、核心接口、会话流程、生态采用及模型选择机制，并对比 ACP、MCP、A2A 与 LSP 的分工。
 - [[AI Agent Skill 拆分：从大文档到按需加载]] — 介绍 AI Agent Skill 的拆分逻辑，说明为什么 SKILL.md 应该只作为入口文件，如何通过 references、scripts、--help 和交叉引用实现按需加载，降低 token 成本并提升执行稳定性。
 - [[AI Agent Standards]]
 - [[AI Skills]]
@@ -101,6 +102,7 @@
 - [[HTTP Protocol Analysis]]
 - [[Harness Engineering]]
 - [[Hash Functions]]
+- [[ID卡和IC卡怎么区分：频率、读写能力与实用识别方法]] — 从工作频率、读写能力和安全性出发，介绍ID卡与IC卡的区别，并提供手机NFC、卡面编号、线圈观察和专业工具等识别方法。
 - [[Java Interview Preparation]]
 - [[LAN Device Discovery]]
 - [[LLM API Protocols]]
@@ -136,11 +138,17 @@
 - [[Windows Concurrency]]
 - [[bee源码分析]] — beego编译工具bee的源码分析。这里只介绍bee run原理。
 - [[xorm Database Tuning]]
+- [[《程序员修炼之道》9 条核心工程理念，读懂务实开发思维]] — 从 DRY、破窗理论、正交性到曳光弹、原型、契约设计，梳理《程序员修炼之道》的 9 条核心工程理念，理解如何控制变更、验证方案并做出务实的工程权衡。
+- [[从拆字到组字：一个汉字部件反向查询工具是怎样实现的]] — 解析 cyeam.com 组字工具的使用方式与实现：反向索引、繁简与异体兼容、递归部件合并、性能控制，以及可收录的动态 SEO。
 - [[别再造万能 Agent 了：为什么多 Agent 架构更优雅]] — 从专业分工、成本、容错、安全四个维度，对比全能大 Agent 与多 Agent 架构的优劣，帮你做出正确的系统设计选择。
 - [[大模型从训练到落地：一文看懂全链路技术栈]] — 从模型训练、格式转换、高性能推理到 AI 应用开发，梳理大模型落地的四大核心环节及其关键工具与框架。
 - [[如何估算 Token 数量：基于内容规模的快速估算法]] — 介绍 LLM Token 估算的核心方法，从精确计算到基于内容规模的快速估算技巧，包括按字符数、语言类型、内容类型的经验公式和参考表，帮助你在调用 API 前快速预判成本。
+- [[小米与 Mac 如何互联：从设备广播、身份认证到剪贴板和文件传输]] — 结合小米官方资料和 Mi Clip 的实现，用部署图与连接时序说明手机、Mac 和账号服务器各自的职责，再解释设备发现、同账号认证、剪贴板推送与文件传输的完整过程。
+- [[小米盒子 4SE 安装 Armbian：系统引导、eMMC 安装与 SSH 配置]] — 记录小米盒子 4SE 安装 Armbian 的步骤，包括 FEL 引导、复用原厂 U-Boot、设备树适配、eMMC 写入、Wi-Fi 配置及 SSH 登录验证。
+- [[把邮箱交给 AI：cyeam-cli mail skill 多邮箱收发指南]] — 用 cyeam-cli 的 mail skill 管理 Zoho、Gmail 等多个邮箱：从读取、总结到发送邮件，再到安全配置的完整实践。
 - [[用 ESP32-S3 造一辆遥控小车：BLE/WiFi 双模、自动寻迹、路线记忆]] — 基于 ESP32-S3 + L298N 电机驱动 + 4 个直流减速电机，打造一辆支持 BLE 蓝牙遥控、WiFi 仪表盘驾驶舱、五路红外自动寻迹、路线学习与回放的全功能遥控车。
 - [[百度云推送——Go语言实现类库]] — 把之前写好的百度云推送封装成了Go包。只是实现了最简单的消息推送。。
+- [[网站接入 reCAPTCHA 人机验证实战指南]] — 从注册密钥、前端集成到 Go 后端验证，完整讲解 Google reCAPTCHA 的接入流程、版本选择、分数判定与安全注意事项。
 
 ## tools
 - [[Bing Wallpaper Updater]]
