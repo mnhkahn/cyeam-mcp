@@ -40,6 +40,7 @@
 - [[AI Agent Skill 拆分：从大文档到按需加载]] — 介绍 AI Agent Skill 的拆分逻辑，说明为什么 SKILL.md 应该只作为入口文件，如何通过 references、scripts、--help 和交叉引用实现按需加载，降低 token 成本并提升执行稳定性。
 - [[AI Agent Standards]]
 - [[AI Skills]]
+- [[AI 到底如何提效：打破职能壁垒、宏观把控与测试兜底]] — 从“个人提效不等于组织提效”聊起，结合 4 天完成 3 周底层核心模块重构的实战经验，探讨 AI 真正提效的三个关键：打破传统职能分工、放弃逐行 Review 转向宏观把控，以及补齐项目的可测能力。
 - [[AI 模型类型速查指南]] — 一文搞懂 Text、Multimodal、Reasoning、Image Generation 等各类 AI 模型的区别和代表产品。
 - [[AI 编程这一年：工具体验、架构变革与未来思考]] — 从豆包、DeepSeek、Trae 到 Claude Code、OpenCode，梳理各大 AI 编程工具的真实体验，并探讨 AI 如何重塑软件架构与产品形态。
 - [[AI模型名称里的密码：如何从名字读懂模型类型与架构]] — 面对琳琅满目的模型名称，本文教你从命名规则中快速识别模型的厂商、版本、参数量、能力取向和架构特征。

@@ -206,6 +206,7 @@
     "techniques/agent_client_protocol",
     "techniques/agent_harness_five_primitives",
     "techniques/ai_coding_tools_experience_architecture",
+    "techniques/ai_efficiency",
     "techniques/ai_model_naming_conventions",
     "techniques/ai_model_types_guide",
     "techniques/ask_user_question",
