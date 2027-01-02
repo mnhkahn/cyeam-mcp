@@ -133,6 +133,7 @@
 - [[String Search Algorithms]]
 - [[Superpowers 如何“插装”进 Claude Code：注入机制与双环执法架构]] — 拆解 Superpowers 如何通过 Claude Code 原生 Plugin + Hooks 注入强制性 Meta-Skill，以及它「离线 eval 执法 + 运行时行为塑形」的双环架构——运行时几乎不执行代码，真正的强制力来自离线评估闭环。
 - [[TOTP Authentication]]
+- [[The State of LLMs 2026：开源模型只落后 3~6 个月，架构比拼全在省显存]] — 编译 Sebastian Raschka 年度总结：2026 年开源权重模型发布 98 个、与闭源差距缩小到 3~6 个月；架构创新围绕 KV cache 做文章（MLA、混合注意力、循环 Transformer、n-gram 嵌入）；预训练远未撞墙，post-training 与 harness 工程贡献巨大；决策模型意外走红。文末附他对 2027 的预测。
 - [[URL Shortening]]
 - [[Web Architecture Concepts]]
 - [[Web Scraping]]
